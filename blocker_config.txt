@@ -1,0 +1,4 @@
+ON
+09:00
+17:55
+python.org,google.com,yandex.ru
